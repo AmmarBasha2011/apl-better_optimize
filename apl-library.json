@@ -1,0 +1,20 @@
+{
+  "name": "better_optimize",
+  "package": "better_optimize",
+  "version": "1.0.0",
+  "title": "مكتبة better_optimize — مكتبة better_optimize للغة APL للغة APL",
+  "description": "مكتبة better_optimize للغة APL. كلمات عربية للغة APL تلف حزمة better_optimize.",
+  "entry": "better_optimize_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "better_optimize"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "better_optimize"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-better_optimize"
+}
